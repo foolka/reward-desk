@@ -1,7 +1,7 @@
 {
   "name": "reward-desk",
   "productName": "Reward Desk",
-  "version": "0.12.0",
+  "version": "0.15.1",
   "private": true,
   "description": "Direct Twitch sound and video rewards for OBS",
   "author": "FermionaPlay",
@@ -14,6 +14,8 @@
     "start": "electron .",
     "test": "node --test tests/*.test.cjs",
     "test:ui": "node tools/test-ui.cjs",
+    "test:steam-ui": "node tools/test-steam-ui.cjs",
+    "test:shared-ui": "node tools/test-shared-ui.cjs",
     "test:startup-ui": "node tools/test-startup-ui.cjs",
     "test:library-ui": "node tools/test-library-ui.cjs",
     "test:channel-ui": "node tools/test-channel-ui.cjs",
@@ -27,13 +29,19 @@
     "test:appearance-ui": "node tools/test-appearance-ui.cjs",
     "test:update-helper": "node tools/test-update-helper.cjs",
     "build": "node tools/build.cjs",
-    "installer": "node tools/build-installer.cjs"
+    "installer": "node tools/build-installer.cjs",
+    "test:private-ui": "node tools/test-private-storage-ui.cjs"
   },
   "dependencies": {
     "@twurple/api": "8.2.0",
     "@twurple/auth": "8.2.0",
     "@twurple/eventsub-ws": "8.2.0",
     "lucide": "0.468.0"
+  },
+  "overrides": {
+    "@electron/asar": { "glob": "14.0.7", "minimatch": "11.0.10" },
+    "cross-spawn": "7.1.2",
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@electron/packager": "20.3.0",

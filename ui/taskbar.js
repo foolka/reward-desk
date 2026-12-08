@@ -41,6 +41,7 @@
   // This element is included only in each standalone app's settings page.
   class DeskTaskbar extends HTMLElement {
     connectedCallback() {
+      if (!window.desk?.taskbarStatus) { this.hidden = true; return; }
       this.classList.add('b-taskbar');
       this.state ||= 'checking';
       this.paint();
