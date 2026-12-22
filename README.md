@@ -1,5 +1,7 @@
 # Reward Desk
 
+**0.15.2 · Росписи Steam.** Очередь распознаёт ссылки вида .https://steamcommunity.com/id/имя/ и обычные ссылки. Ссылка открывается без начальной точки. Скрытие сообщения в чате не гарантируется. Если используете обе версии, обновите их вместе.
+
 Бесплатная Windows-программа FermionaPlay для звуковых и видео-наград Twitch. Прямое подключение к Twitch, без Streamer.bot и без внешнего сервера воспроизведения.
 
 [Скачать приложение](https://github.com/foolka/reward-desk/releases/latest) · [Сайт и инструкции](https://fermionaplay.win/ru/apps/reward-desk/) · [Отдельный проект OBS-плагина](https://github.com/foolka/reward-desk-obs)
